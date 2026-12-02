@@ -8656,5 +8656,18 @@
     "status": "success",
     "pin_url": "https://www.pinterest.com/pin/1112952126705072999/",
     "error": null
+  },
+  {
+    "timestamp": "2026-12-02T21:40:03.745Z",
+    "listing_id": 4630902610,
+    "title": "Classic Tennis Choker in Silver, Minimalist CZ Necklace, Choose Your Size Diamond Simulant Chain, Everyday Layering, Anniversary Gift",
+    "pin_number": 1,
+    "media_type": "image",
+    "media_label": "Fotoğraf 1",
+    "board": "InspireBySelin Necklace",
+    "etsy_url": "https://www.etsy.com/listing/4630902610/classic-tennis-choker-in-silver",
+    "status": "success",
+    "pin_url": null,
+    "error": null
   }
 ]
